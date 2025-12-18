@@ -14,6 +14,7 @@ import 'pages/expensas_page.dart';
 import 'pages/objetos_perdidos_page.dart';
 import 'pages/areas_comunes_page.dart';
 import 'pages/mis_reservas_page.dart';
+import 'pages/dashboard_page.dart';
 import 'services/fcm_service.dart';
 import 'config/stripe_config.dart';
 
@@ -117,6 +118,7 @@ class _MyAppState extends State<MyApp> {
             ObjetosPerdidosPage(onToggleTheme: _toggleTheme, isDark: _isDark),
         "/areas-comunes": (context) => const AreasComunesPage(),
         "/mis-reservas": (context) => const MisReservasPage(),
+        "/dashboard": (context) => const DashboardPage(),
       },
     );
   }

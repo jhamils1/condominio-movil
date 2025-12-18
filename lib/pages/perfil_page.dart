@@ -151,6 +151,15 @@ class _PerfilPageState extends State<PerfilPage> {
               },
             ),
             ListTile(
+              leading: const Icon(Icons.dashboard),
+              title: const Text("Dashboard Financiero"),
+              subtitle: const Text("Estadísticas y gráficos"),
+              onTap: () {
+                Navigator.pop(context);
+                Navigator.pushNamed(context, "/dashboard");
+              },
+            ),
+            ListTile(
               leading: const Icon(Icons.face),
               title: const Text("Reconocimiento Facial"),
               subtitle: const Text("Verificar acceso"),

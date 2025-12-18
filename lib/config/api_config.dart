@@ -1,7 +1,7 @@
 class ApiConfig {
   // URL base de tu backend Django
   static const String baseUrl =
-      'https://despliegue-back-production.up.railway.app/api';
+      'http://192.168.0.15:8000/api';
 
   // Stripe Publishable Key (para procesar pagos)
   static const String stripePublishableKey =
